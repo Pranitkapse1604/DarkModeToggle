@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.theme-transition * {
+  transition: background-color 300ms ease,color 300ms ease,transform 300ms ease, box-shadow 300ms ease;
+}
